@@ -1,4 +1,4 @@
 = config-lifecycle notes
 
-Library-only package docs live in the README and OpenShellOrg SOS protocol page.
+Library-only package docs live in the README and the FreeCLI Config Lifecycle Management spec on the docs hub.
 This folder holds package-local notes for contributors.
